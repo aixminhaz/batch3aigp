@@ -1,0 +1,6 @@
+{
+  "name": "Panjabi Point Footer",
+  "description": "Responsive dark slate e-commerce footer section for Panjabi Point featuring Bengali categories, contact details, verified purchase toast, and floating chat controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
